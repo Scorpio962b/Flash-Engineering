@@ -1,2 +1,2 @@
 # Flash-Engineering
-creating a basic repository for red academy
+Creating a basic repository for red academy
